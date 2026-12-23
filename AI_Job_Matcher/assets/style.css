@@ -1,0 +1,216 @@
+/* Purple & Blue Professional Theme for AI Job Matcher & Interview Preparation System */
+
+:root {
+    --primary-purple: #5b21b6;
+    --secondary-purple: #7c3aed;
+    --accent-blue: #2563eb;
+    --soft-blue: #3b82f6;
+    --surface-bg: #ffffff;
+    --soft-card: #f5f3ff;
+    --border-subtle: #e2e8f0;
+    --text-dark: #0f172a;
+    --text-muted: #475569;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1220px;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(125deg, #4c1d95 0%, #5b21b6 42%, #2563eb 100%);
+    color: #ffffff;
+    padding: 1.6rem 2rem;
+    border-radius: 16px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 10px 28px rgba(76, 29, 149, 0.22);
+}
+
+.hero-banner h1 {
+    margin: 0 0 0.35rem 0;
+    font-size: 1.85rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+
+.hero-banner p {
+    margin: 0;
+    font-size: 0.98rem;
+    color: #e0e7ff;
+    line-height: 1.45;
+}
+
+/* Section header accent */
+.section-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, #ede9fe, #dbeafe);
+    color: #4c1d95;
+    font-weight: 600;
+    font-size: 0.76rem;
+    padding: 0.22rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Metric Cards */
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #6d28d9;
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    margin-bottom: 0.75rem;
+}
+
+.metric-card.blue {
+    border-top-color: #2563eb;
+}
+
+.metric-card.emerald {
+    border-top-color: #059669;
+}
+
+.metric-card.amber {
+    border-top-color: #d97706;
+}
+
+.metric-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.25rem;
+}
+
+.metric-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1.15;
+}
+
+.metric-sub {
+    font-size: 0.78rem;
+    color: #64748b;
+    margin-top: 0.2rem;
+}
+
+/* Info & Disclaimer Boxes */
+.disclaimer-box {
+    background: #fffbeb;
+    border-left: 4px solid #d97706;
+    border-radius: 8px;
+    padding: 0.85rem 1.05rem;
+    color: #92400e;
+    font-size: 0.88rem;
+    margin: 0.75rem 0 1rem 0;
+}
+
+.verified-box {
+    background: #ecfdf5;
+    border-left: 4px solid #059669;
+    border-radius: 8px;
+    padding: 0.85rem 1.05rem;
+    color: #065f46;
+    font-size: 0.88rem;
+    margin: 0.75rem 0 1rem 0;
+}
+
+.info-box {
+    background: linear-gradient(90deg, #f5f3ff, #eff6ff);
+    border-left: 4px solid #5b21b6;
+    border-radius: 8px;
+    padding: 0.85rem 1.05rem;
+    color: #1e293b;
+    font-size: 0.9rem;
+    margin: 0.65rem 0 1rem 0;
+}
+
+/* Skill chips */
+.chip-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.42rem;
+    margin: 0.4rem 0 0.9rem 0;
+}
+
+.chip {
+    padding: 0.24rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.chip-match {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.chip-miss {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.chip-purple {
+    background: #ede9fe;
+    color: #5b21b6;
+    border: 1px solid #c4b5fd;
+}
+
+.chip-blue {
+    background: #dbeafe;
+    color: #1d4ed8;
+    border: 1px solid #93c5fd;
+}
+
+.chip-amber {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+}
+
+/* Cards for Projects / Rounds */
+.detail-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 0.9rem;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.detail-card h4 {
+    margin: 0 0 0.4rem 0;
+    color: #4c1d95;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #faf5ff 0%, #eff6ff 100%);
+    border-right: 1px solid #ddd6fe;
+}
+
+/* Primary Buttons */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #5b21b6 0%, #2563eb 100%);
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.stButton > button[kind="primary"]:hover {
+    box-shadow: 0 6px 16px rgba(91, 33, 182, 0.28);
+    transform: translateY(-1px);
+}
